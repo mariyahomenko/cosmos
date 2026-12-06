@@ -1,0 +1,374 @@
+{
+  "date_utc": "2026-10-10",
+  "tle_file": "tle-2026/2026-10-10.tle",
+  "sites": [
+    {
+      "name": "Барнаул",
+      "lat": 53.3548,
+      "lon": 83.7456,
+      "height_m": 200
+    },
+    {
+      "name": "Мурманск",
+      "lat": 68.9585,
+      "lon": 33.0827,
+      "height_m": 50
+    },
+    {
+      "name": "Сингапур",
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "height_m": 15
+    }
+  ],
+  "orbital_parameters": {
+    "NOAA 20 (JPSS-1)": {
+      "norad": "43013",
+      "inclination_deg": 98.7858,
+      "eccentricity": 5.16e-05,
+      "period_min": 101.44203637651826,
+      "mean_altitude_km": 826.9431964633486
+    },
+    "METEOR-M2 3": {
+      "norad": "57166",
+      "inclination_deg": 98.5956,
+      "eccentricity": 0.0003863,
+      "period_min": 101.11977780793924,
+      "mean_altitude_km": 811.6758246644949
+    }
+  },
+  "summary": {
+    "NOAA 20 (JPSS-1) / Барнаул": {
+      "threshold_deg": 30.0,
+      "all_horizon_passes": 10,
+      "selected_passes": 4,
+      "total_duration_min": 60.077020616666665,
+      "max_elevation_deg": 45.99044780630042
+    },
+    "NOAA 20 (JPSS-1) / Мурманск": {
+      "threshold_deg": 30.0,
+      "all_horizon_passes": 12,
+      "selected_passes": 6,
+      "total_duration_min": 90.82920371666667,
+      "max_elevation_deg": 84.47898274458261
+    },
+    "NOAA 20 (JPSS-1) / Сингапур": {
+      "threshold_deg": 10.0,
+      "all_horizon_passes": 5,
+      "selected_passes": 3,
+      "total_duration_min": 43.13985803333333,
+      "max_elevation_deg": 85.21546961909712
+    },
+    "METEOR-M2 3 / Барнаул": {
+      "threshold_deg": 30.0,
+      "all_horizon_passes": 9,
+      "selected_passes": 3,
+      "total_duration_min": 45.05278723333333,
+      "max_elevation_deg": 81.82924934045833
+    },
+    "METEOR-M2 3 / Мурманск": {
+      "threshold_deg": 30.0,
+      "all_horizon_passes": 12,
+      "selected_passes": 6,
+      "total_duration_min": 89.81346326666667,
+      "max_elevation_deg": 87.16221140758987
+    },
+    "METEOR-M2 3 / Сингапур": {
+      "threshold_deg": 30.0,
+      "all_horizon_passes": 4,
+      "selected_passes": 2,
+      "total_duration_min": 30.0343813,
+      "max_elevation_deg": 59.865387470453456
+    }
+  },
+  "passes": [
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Барнаул",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T06:02:48+00:00",
+      "max_utc": "2026-10-10T06:10:10+00:00",
+      "set_utc": "2026-10-10T06:17:34+00:00",
+      "duration_min": 14.7733127,
+      "max_elevation_deg": 36.59309973490509,
+      "rise_azimuth_deg": 133.83606416737132,
+      "set_azimuth_deg": 348.5430069634924
+    },
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Барнаул",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T07:42:43+00:00",
+      "max_utc": "2026-10-10T07:50:18+00:00",
+      "set_utc": "2026-10-10T07:57:58+00:00",
+      "duration_min": 15.257744933333333,
+      "max_elevation_deg": 45.99044780630042,
+      "rise_azimuth_deg": 181.50872249683215,
+      "set_azimuth_deg": 341.16481128919554
+    },
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Барнаул",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T19:54:08+00:00",
+      "max_utc": "2026-10-10T20:01:47+00:00",
+      "set_utc": "2026-10-10T20:09:23+00:00",
+      "duration_min": 15.24923,
+      "max_elevation_deg": 45.35199767304746,
+      "rise_azimuth_deg": 18.915377904036987,
+      "set_azimuth_deg": 178.07677517084306
+    },
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Барнаул",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T21:34:31+00:00",
+      "max_utc": "2026-10-10T21:41:56+00:00",
+      "set_utc": "2026-10-10T21:49:19+00:00",
+      "duration_min": 14.796732983333333,
+      "max_elevation_deg": 37.055433426108905,
+      "rise_azimuth_deg": 11.507653483902066,
+      "set_azimuth_deg": 225.75766174874894
+    },
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Мурманск",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T01:12:08+00:00",
+      "max_utc": "2026-10-10T01:19:54+00:00",
+      "set_utc": "2026-10-10T01:27:38+00:00",
+      "duration_min": 15.4891433,
+      "max_elevation_deg": 72.34626003973614,
+      "rise_azimuth_deg": 26.602071765533356,
+      "set_azimuth_deg": 218.22227856006745
+    },
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Мурманск",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T02:52:17+00:00",
+      "max_utc": "2026-10-10T02:59:39+00:00",
+      "set_utc": "2026-10-10T03:07:00+00:00",
+      "duration_min": 14.725600816666667,
+      "max_elevation_deg": 35.061073047984664,
+      "rise_azimuth_deg": 37.53336286071122,
+      "set_azimuth_deg": 254.36521797952213
+    },
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Мурманск",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T07:49:38+00:00",
+      "max_utc": "2026-10-10T07:57:04+00:00",
+      "set_utc": "2026-10-10T08:04:31+00:00",
+      "duration_min": 14.896515183333333,
+      "max_elevation_deg": 39.07643367404907,
+      "rise_azimuth_deg": 112.04741621020283,
+      "set_azimuth_deg": 324.8876292299484
+    },
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Мурманск",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T09:29:12+00:00",
+      "max_utc": "2026-10-10T09:36:57+00:00",
+      "set_utc": "2026-10-10T09:44:45+00:00",
+      "duration_min": 15.548247283333334,
+      "max_elevation_deg": 84.47898274458261,
+      "rise_azimuth_deg": 148.8740311193786,
+      "set_azimuth_deg": 334.94536302888577
+    },
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Мурманск",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T11:10:13+00:00",
+      "max_utc": "2026-10-10T11:17:43+00:00",
+      "set_utc": "2026-10-10T11:25:18+00:00",
+      "duration_min": 15.084501516666668,
+      "max_elevation_deg": 37.20382356961552,
+      "rise_azimuth_deg": 188.9435524077178,
+      "set_azimuth_deg": 341.4444277950377
+    },
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Мурманск",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T23:12:47+00:00",
+      "max_utc": "2026-10-10T23:20:21+00:00",
+      "set_utc": "2026-10-10T23:27:53+00:00",
+      "duration_min": 15.085195616666665,
+      "max_elevation_deg": 37.14793560839233,
+      "rise_azimuth_deg": 18.547148089861942,
+      "set_azimuth_deg": 170.98960681214444
+    },
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Сингапур",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T05:47:43+00:00",
+      "max_utc": "2026-10-10T05:54:59+00:00",
+      "set_utc": "2026-10-10T06:02:11+00:00",
+      "duration_min": 14.467502733333333,
+      "max_elevation_deg": 29.9392080872009,
+      "rise_azimuth_deg": 147.47531263994173,
+      "set_azimuth_deg": 6.819261182929678
+    },
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Сингапур",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T07:28:18+00:00",
+      "max_utc": "2026-10-10T07:34:54+00:00",
+      "set_utc": "2026-10-10T07:41:31+00:00",
+      "duration_min": 13.22588915,
+      "max_elevation_deg": 17.88264430538454,
+      "rise_azimuth_deg": 197.4461101505284,
+      "set_azimuth_deg": 317.2923830095779
+    },
+    {
+      "satellite": "NOAA 20 (JPSS-1)",
+      "site": "Сингапур",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T18:27:05+00:00",
+      "max_utc": "2026-10-10T18:34:47+00:00",
+      "set_utc": "2026-10-10T18:42:31+00:00",
+      "duration_min": 15.44646615,
+      "max_elevation_deg": 85.21546961909712,
+      "rise_azimuth_deg": 13.424272560819226,
+      "set_azimuth_deg": 191.4106549060079
+    },
+    {
+      "satellite": "METEOR-M2 3",
+      "site": "Барнаул",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T03:17:33+00:00",
+      "max_utc": "2026-10-10T03:25:00+00:00",
+      "set_utc": "2026-10-10T03:32:22+00:00",
+      "duration_min": 14.827253366666667,
+      "max_elevation_deg": 36.65080446686166,
+      "rise_azimuth_deg": 19.963186937191118,
+      "set_azimuth_deg": 171.58682528561323
+    },
+    {
+      "satellite": "METEOR-M2 3",
+      "site": "Барнаул",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T04:57:34+00:00",
+      "max_utc": "2026-10-10T05:05:02+00:00",
+      "set_utc": "2026-10-10T05:12:26+00:00",
+      "duration_min": 14.852020649999998,
+      "max_elevation_deg": 43.764575910831304,
+      "rise_azimuth_deg": 11.786687791333557,
+      "set_azimuth_deg": 219.83398377540144
+    },
+    {
+      "satellite": "METEOR-M2 3",
+      "site": "Барнаул",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T14:44:54+00:00",
+      "max_utc": "2026-10-10T14:52:33+00:00",
+      "set_utc": "2026-10-10T15:00:16+00:00",
+      "duration_min": 15.373513216666668,
+      "max_elevation_deg": 81.82924934045833,
+      "rise_azimuth_deg": 164.95981832712687,
+      "set_azimuth_deg": 344.4535324591533
+    },
+    {
+      "satellite": "METEOR-M2 3",
+      "site": "Мурманск",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T06:35:30+00:00",
+      "max_utc": "2026-10-10T06:42:54+00:00",
+      "set_utc": "2026-10-10T06:50:14+00:00",
+      "duration_min": 14.730738050000001,
+      "max_elevation_deg": 32.6330423819775,
+      "rise_azimuth_deg": 17.62289317470966,
+      "set_azimuth_deg": 165.34265029461517
+    },
+    {
+      "satellite": "METEOR-M2 3",
+      "site": "Мурманск",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T08:15:46+00:00",
+      "max_utc": "2026-10-10T08:23:29+00:00",
+      "set_utc": "2026-10-10T08:31:09+00:00",
+      "duration_min": 15.385854483333333,
+      "max_elevation_deg": 87.16221140758987,
+      "rise_azimuth_deg": 23.58821964012042,
+      "set_azimuth_deg": 205.9415248518932
+    },
+    {
+      "satellite": "METEOR-M2 3",
+      "site": "Мурманск",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T09:55:45+00:00",
+      "max_utc": "2026-10-10T10:03:11+00:00",
+      "set_utc": "2026-10-10T10:10:34+00:00",
+      "duration_min": 14.818198933333333,
+      "max_elevation_deg": 41.4986376505069,
+      "rise_azimuth_deg": 32.86489411596161,
+      "set_azimuth_deg": 243.33208995795707
+    },
+    {
+      "satellite": "METEOR-M2 3",
+      "site": "Мурманск",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T14:52:31+00:00",
+      "max_utc": "2026-10-10T14:59:42+00:00",
+      "set_utc": "2026-10-10T15:06:53+00:00",
+      "duration_min": 14.37569955,
+      "max_elevation_deg": 31.29092553983695,
+      "rise_azimuth_deg": 99.99914524681508,
+      "set_azimuth_deg": 320.9030821989795
+    },
+    {
+      "satellite": "METEOR-M2 3",
+      "site": "Мурманск",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T16:31:25+00:00",
+      "max_utc": "2026-10-10T16:39:01+00:00",
+      "set_utc": "2026-10-10T16:46:39+00:00",
+      "duration_min": 15.233268383333332,
+      "max_elevation_deg": 61.79843687988759,
+      "rise_azimuth_deg": 135.5872798374249,
+      "set_azimuth_deg": 332.4476671219405
+    },
+    {
+      "satellite": "METEOR-M2 3",
+      "site": "Мурманск",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T18:11:32+00:00",
+      "max_utc": "2026-10-10T18:19:09+00:00",
+      "set_utc": "2026-10-10T18:26:49+00:00",
+      "duration_min": 15.269703866666667,
+      "max_elevation_deg": 53.17559869717542,
+      "rise_azimuth_deg": 174.57321775927795,
+      "set_azimuth_deg": 339.8149830169698
+    },
+    {
+      "satellite": "METEOR-M2 3",
+      "site": "Сингапур",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T01:50:51+00:00",
+      "max_utc": "2026-10-10T01:58:23+00:00",
+      "set_utc": "2026-10-10T02:05:57+00:00",
+      "duration_min": 15.114012033333333,
+      "max_elevation_deg": 59.865387470453456,
+      "rise_azimuth_deg": 19.287861064187382,
+      "set_azimuth_deg": 185.08961090369576
+    },
+    {
+      "satellite": "METEOR-M2 3",
+      "site": "Сингапур",
+      "date_utc": "10.10.2026",
+      "rise_utc": "2026-10-10T14:29:58+00:00",
+      "max_utc": "2026-10-10T14:37:26+00:00",
+      "set_utc": "2026-10-10T14:44:53+00:00",
+      "duration_min": 14.920369266666667,
+      "max_elevation_deg": 43.97454475869974,
+      "rise_azimuth_deg": 180.1903894284927,
+      "set_azimuth_deg": 335.41103495066045
+    }
+  ]
+}
