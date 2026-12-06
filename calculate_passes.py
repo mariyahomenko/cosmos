@@ -1,7 +1,3 @@
-#!/usr/bin/env python3
-"""Расчёт пролётов ИСЗ по TLE через SGP4 без Orbitron.
-Все времена — UTC. Границы сеанса: пересечение геометрического горизонта 0°.
-"""
 from __future__ import annotations
 
 import argparse
